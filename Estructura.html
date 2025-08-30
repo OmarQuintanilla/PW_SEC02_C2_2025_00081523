@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <meta name="description" content="Parte practica del examen practico de programación web">
+    <meta name="author" content="Omar Quintanilla">
+    <title>Proyecto Libro</title>
+    <link rel="stylesheet" href="Estilo.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1 id="main-title">University Demo</h1>
+        <nav>
+            <button onclick="cambiarTitulo()">Cambiar Título</button>
+            <button onclick="cambiarOrden()">Cambiar Orden</button>
+            <button onclick="cambiarColores()">Cambiar Colores</button>
+            <button onclick="agregarImagen()">Agregar Imagen</button>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <section class="cities" id="cities">
+            <div class="city">
+                <h3>London</h3>
+                <p>London is the capital city of England.</p>
+                <p>It is the most populous city in the United Kingdom, with a metropolitan area of over 13 million inhabitants.</p>
+            </div>
+            <div class="city">
+                <h3>Paris</h3>
+                <p>Is the capital of France.</p>
+                <p>The paris area is one of the largest populations centers in europa, with more than 12 million inhabitants</p>
+            </div>
+            <div class="city">
+                <h3>Tokyo</h3>
+                <p>Is the capital of Japan.</p>
+                <p>It is the center of the Greater Tokyo Area, and the most populous metropolitan area in the world</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <p>&copy; Parcial de programación web</p>
+    </footer>
+
+    <script src="Botones.js"></script>
+</body>
+</html>
